@@ -1,0 +1,6 @@
+name: Large Transfer
+event: Transfer
+threshold:
+  absolute: 100000     # misal 100k token
+  relative: 5          # 5% of circulating supply
+severity: high

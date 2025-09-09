@@ -1,0 +1,4 @@
+name: Unlimited Approval
+event: Approval
+condition: allowance == MAX_UINT256
+severity: critical
